@@ -25,7 +25,7 @@ export default function App() {
     <div className="page">
       <header className="nav">
         <div className="logo">
-          ARETE
+          ASPYR
         </div>
 
       </header>
@@ -43,7 +43,7 @@ export default function App() {
           </h1>
 
           <p className="subtitle">
-            Arete is your AI accountability partner that turns your goals
+            Asypr is your AI accountability partner that turns your goals
             into daily actions, adapts your plan, and helps you build
             lasting habits.
           </p>
@@ -51,7 +51,7 @@ export default function App() {
           <form className="signup" onSubmit={handleSubmit}>
             {submitted ? (
               <div className="success">
-                You're on the list. We'll notify you when Arete launches.
+                You're on the list. We'll notify you when Aspyr launches.
               </div>
             ) : (
               <>
@@ -70,16 +70,13 @@ export default function App() {
             )}
           </form>
 
-          <p className="note">
-            No spam. Early users get lifetime launch perks.
-          </p>
         </section>
 
 
         <section className="features">
           <Feature
             title="Daily Check-ins"
-            text="Reflect on your progress and let Arete understand what is working."
+            text="Reflect on your progress and let Aspyr understand what is working."
           />
 
           <Feature
@@ -102,7 +99,7 @@ export default function App() {
           <p>
             Most people know what they should do.
             The hard part is doing it consistently.
-            Arete bridges the gap between intention and action.
+            Aspyr bridges the gap between intention and action.
           </p>
         </section>
 

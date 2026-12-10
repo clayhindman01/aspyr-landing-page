@@ -1,5 +1,11 @@
 # React + Vite
 
+## Privacy policy
+
+The public privacy policy is served at `/aspyr-landing-page/privacy/` on GitHub
+Pages. Update `public/privacy/index.html` when Aspyr's data practices change.
+Deploy the site before using the URL in App Store Connect.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

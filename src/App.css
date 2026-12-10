@@ -260,6 +260,19 @@ h1 {
 
 }
 
+.footer {
+  padding: 24px;
+  text-align: center;
+}
+
+.footer a {
+  color: #bcbcbc;
+}
+
+.footer a:hover {
+  color: #b89b5e;
+}
+
 
 
 @media(max-width:600px){

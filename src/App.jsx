@@ -117,6 +117,9 @@ export default function App() {
           </button>
         </section>
       </main>
+      <footer className="footer">
+        <a href={`${import.meta.env.BASE_URL}privacy/`}>Privacy Policy</a>
+      </footer>
     </div>
   );
 }

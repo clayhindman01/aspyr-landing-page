@@ -118,6 +118,7 @@ export default function App() {
         </section>
       </main>
       <footer className="footer">
+        <a href={`${import.meta.env.BASE_URL}support/`}>Support</a>
         <a href={`${import.meta.env.BASE_URL}privacy/`}>Privacy Policy</a>
       </footer>
     </div>
